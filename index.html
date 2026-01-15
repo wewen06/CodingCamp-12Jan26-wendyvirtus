@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <title>Computer Engineering</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- navbar -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="assets/tekkom.png" alt="MyCompany Logo">
+    <div class="logo-text">
+      <span>Computer Engineering</span>
+      <p>Universitas Jenderal Soedirman</p>
+    </div>
+  </div>
+  <ul class="nav-menu" type="none">
+    <li><a href="#home"><b>Home</b></a></li>
+    <li><a href="#profile"><b>Our Profile</b></a></li>
+    <li><a href="#message"><b>Message Us</b></a></li>
+  </ul>
+</nav>
+
+<!-- home -->
+<section id="home" class="home">
+  <div class="home-content">
+    <h1 id="welcome-text">Hi, Welcome to Our Website</h1>
+    <p>Building digital solutions for a better future</p>
+  </div>
+</section>
+
+<!-- profile -->
+<section id="profile" class="profile">
+  <h2>Our Profile</h2>
+  <hr>
+  <div class="about">
+    <h3>About Computer Engineering</h3>
+    <p>
+      A Computer Engineering graduate who is able to act as a reliable leader in developing safe and efficient systems, and is able to mitigate critical problems in computer-based systems, as well as having an entrepreneurial spirit in computer engineering activities relevant to agricultural, fisheries, health, and industrial manufacturing systems.
+    </p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Vision</h3>
+      <p>In 2034, "to become a leading study program at the international level in the development and implementation of computer systems based on the development of local resources and wisdom."</p>
+    </div>
+
+    <div class="card">
+      <h3>Mission</h3>
+      <ul>
+        <li>Providing high-quality education in computer engineering that aligns with the latest developments in the world of computer engineering.</li>
+        <li>Conducting computer engineering-based research and development to enhance scientific contributions and innovation.</li>
+        <li>Producing graduates with high technical skills, creativity, and integrity.</li>
+        <li>Building collaborations with industry and related institutions to ensure the curriculum's relevance to job market demands.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- message Us -->
+<section id="message" class="message">
+  <h2>Message Us</h2>
+
+  <div class="message-container">
+    <form id="messageForm" class="form">
+
+      <label>Nama</label>
+      <input type="text" id="name" placeholder="Nama">
+
+      <label>Tanggal Lahir</label>
+      <input type="date" id="birthdate">
+
+      <label>Jenis Kelamin</label>
+      <div class="radio-group">
+        <label>
+          <input type="radio" name="gender" value="Laki-Laki">
+          Laki-Laki
+        </label>
+        <label>
+          <input type="radio" name="gender" value="Perempuan">
+          Perempuan
+        </label>
+      </div>
+
+      <label>Pesan</label>
+      <textarea id="messageText" placeholder="Pesan"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="result">
+      <h3>Submitted Data</h3>
+      <p id="resultText">No data yet</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Computer Engineering</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
